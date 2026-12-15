@@ -1,0 +1,1 @@
+</main><footer class="site-footer"><div><b>Dimsum Aini</b><p>Dimsum homemade untuk setiap momen bahagia.</p></div><div><b>Pemesanan WhatsApp</b><p><a href="https://wa.me/6283110772017" target="_blank" rel="noopener">083110772017</a></p></div><small>© <?=date('Y')?> Dimsum Aini.</small></footer><script src="<?=$prefix?>assets/js/app.js"></script></body></html>
